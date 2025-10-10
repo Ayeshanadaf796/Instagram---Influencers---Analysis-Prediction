@@ -64,4 +64,11 @@ This project explores **Instagram influencer data** to extract insights on engag
 5. **Marketing Recommendations**: Focus on high-ROI influencers. 
 
 ---
+## Strategic Recommendations
+1. United States offers the widest influencer reach, ideal for large-scale brand visibility.
+2. Partnering with high-engagement creators (e.g., j.m, thv) can drive strong Return on Investment (ROI) regardless of follower count.
+3. Brazil and India present growing, cost-effective markets for regional expansion.
+
+
+
 
