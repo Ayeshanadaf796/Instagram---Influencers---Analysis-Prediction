@@ -1,4 +1,4 @@
-# Data-Driven Analysis Of Instagram Influencers 📈📸
+# Modeling Instagram Influencer Performance and ROI Across 15 Countries & 20+ niches 📈📸
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
 ![SQL](https://img.shields.io/badge/SQL-MySQL-orange)
